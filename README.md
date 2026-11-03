@@ -13,5 +13,5 @@ Aplicación web desarrollada para la gestión integral de Seguridad y Salud en e
 ## Tecnologías Utilizadas
 *   **Backend:** Laravel (PHP)
 *   **Base de Datos:** MySQL
-*   **Frontend:** Blade, Tailwind CSS, JavaScript (o Bootstrap, dependiendo de lo que hayas usado)
+*   **Frontend:** Blade, JavaScript, Tailwind CSS, Bootstrap.
 *   **Servidor Local:** XAMPP / Laragon
